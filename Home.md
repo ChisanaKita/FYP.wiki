@@ -5,6 +5,7 @@ Here you can find all useful info regarding this project.
 <details><summary>Documentation</summary><p>
 
 #### Project Initial Report Reference : [Here](https://github.com/ChisanaKita/FYP/blob/master/src/Initial_Report_Guidelines%202020.pdf)
+#### Project Initial Report : [Here](https://docs.google.com/document/d/14uIPqjHrw7tep1-F5qVbMs15CW7AHl1k0RZxsl5fPL8/edit?usp=sharing)
 
 </p></details>
 
