@@ -14,7 +14,7 @@ Here you can find all useful info regarding this project.
 #### [Unity 2020.1.8f1](https://unity3d.com/unity/whats-new/2020.1.8)
 #### [Visual Studio 2019](https://visualstudio.microsoft.com/zh-hant/downloads/)
 #### [Standard Assets]()
-#### [House Model](https://assetstore.unity.com/packages/3d/environments/fantasy/free-fantasy-medieval-houses-and-props-pack-167010#content) 
+#### [House Model](https://assetstore.unity.com/packages/3d/environments/fantasy/free-fantasy-medieval-houses-and-props-pack-167010) 
 #### [3D Max 2021]() Save to `.fbx` format
 
 </p></details>
