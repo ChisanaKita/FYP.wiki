@@ -6,9 +6,13 @@ Here you can find all useful info regarding this project.
 
 #### Project Initial Report Reference : [Here](https://github.com/ChisanaKita/FYP/blob/master/src/Initial_Report_Guidelines%202020.pdf)
 #### Project Initial Report : [Here](https://docs.google.com/document/d/14uIPqjHrw7tep1-F5qVbMs15CW7AHl1k0RZxsl5fPL8/edit?usp=sharing)
-#### Project Initial Report Reference : [Here](https://github.com/ChisanaKita/FYP/blob/master/src/Interim_Report_Guidelines%202020.pdf) 🆕 
+#### Project Initial Report Reference : [Here](https://github.com/ChisanaKita/FYP/blob/master/src/Interim_Report_Guidelines%202020.pdf)
 #### Project Interim Report : [Here](https://docs.google.com/document/d/1KNxDTX5aSXSNhqmPb6ApRgXjZoodl3_izX_-hYLtKSQ/edit)
 #### Project Final   Report : [Here](https://docs.google.com/document/d/1tbOdWBcrLM7wwV29alw5jEhLjzmCnrhUrk1yxLI-39M/edit?usp=sharing) 🆕 
+#### Project Final   Chinese Desciption: [Here](https://docs.google.com/document/d/1alD6qtaJ8wWJ4PHBoVIXWt0YJLo29LCoPw7eMbmCpvI/edit?usp=sharing) 🆕
+#### Project Final   English Desciption: [Here](https://docs.google.com/document/d/1mIrf1rdD8BGCxIpCbp9Qcj4ySETPoym_mt8HnLdFDRI/edit?usp=sharing) 🆕
+#### Project Final   User Guide: [Here](https://docs.google.com/document/d/1ffTnQ7UR75opEK_VukPp5N4GXdG6gawGUPTHyHNtEuI/edit?usp=sharing) 🆕
+#### Project Final   Installation Guide: [Here](https://docs.google.com/document/d/17lTUicaamvu2hlpKbK6TJ_OHYSsve3RS6KYvHJpxHCg/edit?usp=sharing) 🆕
 
 </p></details>
 <br>
