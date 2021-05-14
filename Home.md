@@ -13,6 +13,7 @@ Here you can find all useful info regarding this project.
 #### Project Final   English Desciption: [Here](https://docs.google.com/document/d/1mIrf1rdD8BGCxIpCbp9Qcj4ySETPoym_mt8HnLdFDRI/edit?usp=sharing) 🆕
 #### Project Final   User Guide: [Here](https://docs.google.com/document/d/1ffTnQ7UR75opEK_VukPp5N4GXdG6gawGUPTHyHNtEuI/edit?usp=sharing) 🆕
 #### Project Final   Installation Guide: [Here](https://docs.google.com/document/d/17lTUicaamvu2hlpKbK6TJ_OHYSsve3RS6KYvHJpxHCg/edit?usp=sharing) 🆕
+#### Project Final   Presentation: [Here](https://docs.google.com/presentation/d/1f9uva7GdRvWj8tzW5Wxb5bD9XuEHhNKHah8aBUH7YEs/edit?usp=sharing) 🆕
 
 </p></details>
 <br>
